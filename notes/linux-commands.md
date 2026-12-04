@@ -33,13 +33,13 @@
 
 
 ##Processes and Resource Usage
-Command	What it does
-free -h			: memory usage
-df -h /			: disk space on the main disk
-du -sh folder		: how big a folder is
-ps aux			: snapshot of all processes
-ps aux | grep name	: find a specific process
-top			: live view of CPU and memory (q to quit)
-command &		: run something in the background
-kill PID		: stop a process politely
-kill -9 PID		: force-stop a stuck process
+- Command	What it does
+- free -h			: memory usage
+- df -h /			: disk space on the main disk
+- du -sh folder		: how big a folder is
+- ps aux			: snapshot of all processes
+- ps aux | grep name	: find a specific process
+- top			: live view of CPU and memory (q to quit)
+- command &		: run something in the background
+- kill PID		: stop a process politely
+- kill -9 PID		: force-stop a stuck process
