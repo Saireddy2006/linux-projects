@@ -1,3 +1,25 @@
+## Navigation and core commands
+- pwd : show which folder I am in
+- ls : list what is in the folder
+- ls -l : list with permissions, owner, size, date
+- cd folder : go into a folder
+- cd .. : go up one folder
+- cd ~ : go to my home folder (/home/saitej)
+- mkdir name : create a folder
+- touch file : create an empty file
+- echo "text" > file : write text into a file (replaces content)
+- echo "text" >> file : add text to the end of a file
+- cat file : show what is in a file
+- cp file folder/ : copy
+- mv old new : rename
+- mv file folder/ : move
+- rm file : delete a file (no recycle bin!)
+- rm -r folder : delete a folder and everything in it
+- Paths start from where I am now (check the prompt)
+
+
+
+
 ## Users, groups and permissions
 - useradd -m -s /bin/bash bob 	: create user with home folder and bash
 - passwd bob 			: set password
